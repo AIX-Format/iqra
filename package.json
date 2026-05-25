@@ -94,16 +94,16 @@
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
     "@types/js-yaml": "^4.0.9",
-    "@types/node": "^25.9.0",
+    "@types/node": "^25.9.1",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "better-sqlite3": "^12.10.0",
     "dotenv": "^17.4.2",
     "eslint": "^10",
     "eslint-config-next": "^15.0.0",
-    "tsx": "^4.21.0",
+    "tsx": "^4.22.3",
     "typescript": "^5",
     "vite-tsconfig-paths": "^6.1.1",
-    "vitest": "^4.1.6"
+    "vitest": "^4.1.7"
   }
 }
